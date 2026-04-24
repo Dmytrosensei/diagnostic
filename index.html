@@ -5,21 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Діагностика — Дмитро Мелєхов</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@300;400;700;900&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Space+Mono:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;700;800;900&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Space+Mono:wght@400&display=swap" rel="stylesheet">
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --black: #0D0C0A;
-  --dark: #141210;
-  --surface: #1A1815;
-  --bone: #E8E0D0;
-  --bone-dim: rgba(232,224,208,0.55);
-  --bone-faint: rgba(232,224,208,0.15);
-  --fire: #C4622A;
-  --fire-dim: rgba(196,98,42,0.3);
+  --black: #0E0B08;
+  --dark: #171209;
+  --surface: #1E160F;
+  --bone: #EDE4D4;
+  --bone-dim: rgba(237,228,212,0.72);
+  --bone-faint: rgba(237,228,212,0.15);
+  --fire: #A0722A;
+  --fire-dim: rgba(160,114,42,0.3);
   --border: rgba(232,224,208,0.08);
-  --sans: 'Big Shoulders Display', sans-serif;
+  --sans: 'Raleway', sans-serif;
   --serif: 'EB Garamond', Georgia, serif;
   --mono: 'Space Mono', monospace;
 }
@@ -107,27 +107,27 @@ body::before {
 
 .hero-title {
   font-family: var(--sans);
-  font-size: clamp(36px, 5.5vw, 76px);
-  font-weight: 700;
+  font-size: clamp(38px, 6vw, 82px);
+  font-weight: 900;
   line-height: 1.0;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.02em;
   text-transform: uppercase;
   margin-bottom: 28px;
 }
 
 .hero-title .line-2 {
   color: var(--fire);
-  font-weight: 300;
+  font-weight: 900;
   font-style: normal;
   display: block;
 }
 
 .hero-title .line-3 {
   color: var(--bone-dim);
-  font-weight: 300;
+  font-weight: 800;
   display: block;
   font-size: 0.65em;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.01em;
   margin-top: 8px;
 }
 
@@ -165,7 +165,7 @@ body::before {
 }
 
 .cta-btn:hover {
-  background: #D4723A;
+  background: #B8843A;
   transform: translateY(-2px);
 }
 
@@ -231,7 +231,7 @@ section { padding: 100px 80px; position: relative; }
 .recog-title {
   font-family: var(--sans);
   font-size: clamp(26px, 3vw, 44px);
-  font-weight: 700;
+  font-weight: 900;
   text-transform: uppercase;
   letter-spacing: -0.02em;
   line-height: 1.05;
@@ -490,7 +490,7 @@ section { padding: 100px 80px; position: relative; }
 
 .ts {
   background: rgba(196,98,42,0.0);
-  background: #C4622A;
+  background: #A0722A;
   padding: 32px 24px;
   border-right: 1px solid rgba(13,12,10,0.2);
 }
@@ -580,7 +580,7 @@ section { padding: 100px 80px; position: relative; }
   transform: translateX(-50%);
   width: 800px;
   height: 800px;
-  background: radial-gradient(ellipse, rgba(196,98,42,0.12) 0%, transparent 65%);
+  background: radial-gradient(ellipse, rgba(160,114,42,0.15) 0%, transparent 65%);
   pointer-events: none;
 }
 
@@ -658,7 +658,7 @@ footer {
 .hero-sub { animation: fadeUp 0.7s 0.2s ease both; }
 .cta-wrap { animation: fadeUp 0.7s 0.3s ease both; }
 
-/* MOBILE */
+/* MOBILE — TABLET */
 @media (max-width: 900px) {
   .hero-content { padding: 0 32px 60px; }
   section { padding: 70px 32px; }
@@ -675,6 +675,102 @@ footer {
   .cycle { flex-wrap: wrap; }
   .about-img { max-width: 280px; }
 }
+
+/* MOBILE — PHONE */
+@media (max-width: 480px) {
+  /* Base */
+  body { font-size: 15px; }
+
+  /* Hero */
+  .hero-content { padding: 0 20px 48px; }
+  .hero-rune { font-size: 11px; letter-spacing: 0.1em; }
+  .hero-title { font-size: clamp(36px, 10vw, 54px); line-height: 1.05; }
+  .hero-title .line-2, .hero-title .line-3 { font-size: clamp(34px, 9.5vw, 52px); }
+  .hero-sub { font-size: 15px; }
+  .cta-btn { width: 100%; text-align: center; padding: 16px 24px; font-size: 14px; }
+  .hero-meta { flex-direction: column; gap: 12px; align-items: flex-start; }
+  .hero-meta-item { font-size: 13px; }
+
+  /* Sections */
+  section { padding: 52px 20px; }
+  .section-label { font-size: 10px; }
+  h2 { font-size: clamp(26px, 7vw, 36px); }
+
+  /* Arch band */
+  .arch-band { padding: 12px 20px; }
+  .arch-item { flex: 0 0 100%; font-size: 13px; padding: 10px 0; }
+  .arch-item strong { font-size: 12px; }
+
+  /* Symptoms */
+  .symptom { padding: 20px 0; }
+  .symptom-text { font-size: 15px; }
+
+  /* Mechanism */
+  .mech-sub { font-size: 14px; }
+  .cycle { gap: 8px; }
+  .cycle-step { padding: 10px 14px; font-size: 12px; min-width: 80px; }
+  .cycle-arrow { font-size: 14px; }
+  .cycle-note { font-size: 13px; }
+
+  /* What steps */
+  .what-step-num { font-size: 28px; }
+  .what-step h3 { font-size: 16px; }
+  .what-step p { font-size: 14px; }
+
+  /* Results */
+  .r-num { font-size: 13px; letter-spacing: 0.08em; }
+  .r-text { font-size: 14px; }
+
+  /* For who */
+  .for-list li { font-size: 14px; padding: 12px 0; }
+
+  /* Trans steps */
+  .trans-step { padding: 20px; }
+  .step-num { font-size: 11px; }
+  .trans-step h3 { font-size: 15px; }
+  .trans-step p { font-size: 13px; }
+
+  /* About */
+  .about-img { max-width: 220px; margin: 0 auto; display: block; }
+  .about-text p { font-size: 14px; }
+  .about-tags { gap: 8px; }
+  .about-tag { font-size: 11px; padding: 5px 12px; }
+
+  /* Finale */
+  .finale { padding: 60px 20px; }
+  .finale h2 { font-size: clamp(28px, 8vw, 40px); }
+  .finale-sub { font-size: 14px; }
+  .finale-meta { gap: 16px; }
+
+  /* Footer */
+  footer { padding: 20px; font-size: 12px; }
+}
+
+/* GRAIN TEXTURE */
+body::after {
+  content: '';
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  background-size: 200px 200px;
+}
+
+/* Hero text shadow for Instagram feel */
+.hero-title {
+  text-shadow: 0 2px 40px rgba(0,0,0,0.5);
+}
+
+/* Stronger section labels */
+.s-label, .section-label {
+  font-family: var(--sans);
+  font-weight: 800;
+  letter-spacing: 0.15em;
+}
+
 </style>
 </head>
 <body>
@@ -692,8 +788,8 @@ footer {
       <span class="line-3">але граєш проти себе</span>
     </h1>
     <p class="hero-sub">
-      60 хвилин, щоб побачити що насправді тебе блокує.<br>
-      
+      Ти тут, бо відчуваєш: можеш більше.<br>
+      Але щось всередині щоразу зупиняє рух.
     </p>
     <div class="cta-wrap">
       <a href="https://t.me/dmytromelekhov" class="cta-btn" target="_blank">
@@ -712,7 +808,7 @@ footer {
 <!-- ARCHETYPE BAND -->
 <div class="arch-band">
   <div class="arch-item"><strong>Самосаботаж</strong>Знаєш що робити — але не робиш</div>
-  <div class="arch-item"><strong>Внутрішній стоп</strong>Повторюваний відкат перед важливим</div>
+  <div class="arch-item"><strong>Повторюваний відкат</strong>Підйом є — але щоразу щось скидає назад</div>
   <div class="arch-item"><strong>Витік енергії</strong>Борешся з собою більше ніж з задачами</div>
   <div class="arch-item"><strong>Сором</strong>Відчуття недостатності поруч з сильними</div>
   <div class="arch-item"><strong>Розщепленість</strong>Хочеш одне — робиш інше</div>
@@ -722,14 +818,14 @@ footer {
 <section class="recognition">
   <div class="s-label">Впізнаєш себе</div>
   <h2 class="recog-title">Зовні функціонуєш.<br>Всередині — той самий стоп.</h2>
-  <p class="recog-sub">За кожним повторюваним стопом стоїть внутрішній конфлікт частин.</p>
+  <p class="recog-sub">Відчуваєш свій масштаб — але щось всередині щоразу зупиняє рух.</p>
   <div class="symptoms-grid">
-    <div class="symptom"><span class="sym-n">01</span>Відкладаєш важливі дії, навіть коли розумієш що треба</div>
-    <div class="symptom"><span class="sym-n">02</span>Занижуєш результати, порівнюєш себе з іншими</div>
-    <div class="symptom"><span class="sym-n">03</span>Фантазуєш про масштаб, але не робиш першого кроку</div>
-    <div class="symptom"><span class="sym-n">04</span>Поруч із сильними людьми відчуваєш сором</div>
-    <div class="symptom"><span class="sym-n">05</span>Рухаєшся поштовхами — підйом, потім відкат</div>
-    <div class="symptom"><span class="sym-n">06</span>При напрузі зникаєш фізично або емоційно</div>
+    <div class="symptom"><span class="sym-n">01</span>Відкладаєш важливе — навіть коли розумієш що час діяти</div>
+    <div class="symptom"><span class="sym-n">02</span>Знецінюєш свої результати — немає відчуття що достатньо</div>
+    <div class="symptom"><span class="sym-n">03</span>Відчуваєш свій масштаб, знаєш що робити — але першого кроку немає</div>
+    <div class="symptom"><span class="sym-n">04</span>Поруч із сильними людьми відчуваєш себе меншим</div>
+    <div class="symptom"><span class="sym-n">05</span>Рухаєшся поштовхами — підйом, потім виснаження і відкат</div>
+    <div class="symptom"><span class="sym-n">06</span>При зростанні напруги втрачаєш енергію і зупиняєшся</div>
   </div>
 </section>
 
@@ -739,9 +835,9 @@ footer {
 <section>
   <div class="s-label">Механіка</div>
   <p class="mech-quote">
-    Це не хаос.<br>
-    Це <em>система</em>.<br>
-    І поки ти не побачиш як вона працює — вона керуватиме тобою.
+    Твоя психіка — це система.<br>
+    Поки не бачиш як вона працює —<br>
+    <em>саботуєш себе непомітно для себе.</em>
   </p>
   <div class="cycle">
     <div class="cycle-node">Важливий крок</div>
@@ -771,8 +867,8 @@ footer {
   <div class="what-grid">
     <div>
       <h2 class="what-title">Глибокий розбір.<br>Чітка карта.<br><em>Конкретний маршрут.</em></h2>
-      <p class="what-p">Ти розповідаєш ситуацію. Я задаю питання. Разом збираємо карту: де конфлікт, де стоп, де критик, де витік енергії.</p>
-      <p class="what-p">Після — ти знаєш структуру. І маєш маршрут.</p>
+      <p class="what-p">Ти розповідаєш свою ситуацію. Де застряг, що повторюється, що хочеш але не виходить. Я задаю питання — і разом ми збираємо карту: де конфлікт, де сором, де витік енергії.</p>
+      <p class="what-p">Виходиш з розумінням як влаштована твоя внутрішня система — і дорожньою картою що робити далі.</p>
       <ul class="not-list">
         <li>Ти бачиш свою внутрішню систему</li>
         <li>Розумієш де і чому застряєш</li>
@@ -782,7 +878,7 @@ footer {
     <div class="steps">
       <div class="step">
         <span class="step-n">01</span>
-        <div class="step-body"><strong>Ти розповідаєш</strong>Де застряг, що повторюється, що хочеш але не виходить</div>
+        <div class="step-body"><strong>Досліджуємо твою історію</strong>Де застряг, що повторюється, який страх стоїть за зупинкою</div>
       </div>
       <div class="step">
         <span class="step-n">02</span>
@@ -790,26 +886,26 @@ footer {
       </div>
       <div class="step">
         <span class="step-n">03</span>
-        <div class="step-body"><strong>Знаходимо точку стопу</strong>Чому зупиняєшся перед важливими кроками</div>
+        <div class="step-body"><strong>Знаходимо точку саботажу</strong>Де ти зливаєш енергію і чому — навіть коли хочеш рухатись</div>
       </div>
       <div class="step">
         <span class="step-n">04</span>
-        <div class="step-body"><strong>Отримуєш маршрут</strong>Що потрібно розібрати щоб рухатись далі</div>
+        <div class="step-body"><strong>Отримуєш дорожню карту</strong>З ключами під свою внутрішню систему — щоб рухатись у масштаб</div>
       </div>
     </div>
   </div>
   <div class="results-grid">
     <div class="r-card">
       <div class="r-num">Ясність</div>
-      <p class="r-text">Зрозуміла картина того, що відбувається. Не здогадки — структура</p>
+      <p class="r-text">Бачиш свою внутрішню систему цілісно — де конфлікт, де витік енергії, де саботаж</p>
     </div>
     <div class="r-card">
-      <div class="r-num">Причина стопу</div>
-      <p class="r-text">Побачиш чому застряєш перед важливими кроками і де витікає енергія</p>
+      <div class="r-num">Точка саботажу</div>
+      <p class="r-text">Розумієш звідки береться зупинка — і що за нею стоїть насправді</p>
     </div>
     <div class="r-card">
-      <div class="r-num">Маршрут</div>
-      <p class="r-text">Що потрібно розібрати щоб рухатись. Не загальні поради — конкретний напрямок</p>
+      <div class="r-num">Дорожня карта</div>
+      <p class="r-text">Конкретні ключі під твою систему — що розібрати щоб відновити рух у масштаб</p>
     </div>
   </div>
 </section>
@@ -883,7 +979,7 @@ footer {
       <h3 class="about-name">Дмитро Мелєхов</h3>
       <div class="about-role">Психолог · Чоловічий фасилітатор · Ведучий трансформаційних процесів</div>
       <div class="about-text">
-        <p>Я не пояснюю людині що з нею "не так". Я допомагаю їй побачити як влаштована її внутрішня система — і звідки береться стоп.</p>
+        <p>Допомагаю чоловікам побачити як влаштована їхня внутрішня система — і звідки береться саботаж, відкат, витік енергії.</p>
         <p>Веду індивідуальні 100-денні програми та чоловічі групи. Допомагаю чоловікам проходити глибинні переходи — <em>від розщепленості і самосаботажу до зрілості, сили і власного шляху.</em></p>
       </div>
     </div>
@@ -897,7 +993,7 @@ footer {
     Готовий побачити<br>
     <em>що тебе блокує?</em>
   </h2>
-  <p class="finale-sub">Перший крок — просто написати. Решту розберемо разом.</p>
+  <p class="finale-sub">Напиши в Telegram — і ми знайдемо час для зустрічі. Це може бути початком серйозного руху.</p>
   <a href="https://t.me/dmytromelekhov" class="cta-btn" target="_blank">
     Записатись на діагностику
     <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
